@@ -1,6 +1,6 @@
 module github.com/conduitio/conduit-connector-connectorname
 
-go 1.26.9
+go 1.26.11
 
 require (
 	github.com/conduitio/conduit-commons v0.7.0
